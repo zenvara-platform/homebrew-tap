@@ -8,28 +8,28 @@
 class Zen < Formula
   desc "Lightweight cross-platform CLI for Zenvara"
   homepage "https://github.com/zenvara-platform/cli"
-  version "1.3.2"
+  version "1.4.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/zenvara-platform/cli/releases/download/1.3.2/zen-osx-arm64.tar.gz"
-      sha256 "0929eaa8a00c5f8222a664d469c8de098e680de11d8295d49f4e07b8ab17b583"
+      url "https://github.com/zenvara-platform/cli/releases/download/1.4.0/zen-osx-arm64.tar.gz"
+      sha256 "f5926bad5dc4fb09cd6c2e006c3bfcea160580cd0576870fc19400d4d524911c"
     end
     on_intel do
-      url "https://github.com/zenvara-platform/cli/releases/download/1.3.2/zen-osx-x64.tar.gz"
-      sha256 "32992a69522f0e8a1ebfcaa66c89c69f833a3013b3a1433e915ca4c967dca769"
+      url "https://github.com/zenvara-platform/cli/releases/download/1.4.0/zen-osx-x64.tar.gz"
+      sha256 "630a588cae6012a27930850c91750b714f5fbbece8c4d454d6d14d724200afc5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zenvara-platform/cli/releases/download/1.3.2/zen-linux-arm64.tar.gz"
-      sha256 "44d107b281186c9f249bc694eda5833fa6a45f5b9a6ca5bd2f249a2006a5797f"
+      url "https://github.com/zenvara-platform/cli/releases/download/1.4.0/zen-linux-arm64.tar.gz"
+      sha256 "0822d47fc6417fd1f5cd5e00a9df06e7ff2414b6e206bbc4124415363df11567"
     end
     on_intel do
-      url "https://github.com/zenvara-platform/cli/releases/download/1.3.2/zen-linux-x64.tar.gz"
-      sha256 "bcab7fc10be68fb48c9c664894d8fd8662aff10d51321941e44b2edc794f758f"
+      url "https://github.com/zenvara-platform/cli/releases/download/1.4.0/zen-linux-x64.tar.gz"
+      sha256 "1f732ace09b0c3283b19aaf61d9a68f80537b342f8189c7b96122cbc3b37906d"
     end
   end
 
